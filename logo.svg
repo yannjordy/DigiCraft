@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="100%" height="100%">
+  <style>
+    .st0{fill:#4361EE;}
+    .st1{fill:#3A0CA3;}
+    .st2{fill:#4CC9F0;}
+    .st3{fill:#F8F9FA;}
+    .st4{fill:#2B2D42;}
+    .logo-text{font-family:Arial, sans-serif;font-weight:bold;}
+  </style>
+  <g>
+    <!-- Logo Icon -->
+    <circle class="st1" cx="30" cy="30" r="25"/>
+    <circle class="st0" cx="30" cy="30" r="20"/>
+    <circle class="st2" cx="30" cy="30" r="10"/>
+    
+    <!-- Logo Text -->
+    <text x="65" y="35" class="logo-text st4" font-size="20">DigiMarket</text>
+    <text x="65" y="50" class="logo-text st0" font-size="12">Solutions Numériques</text>
+  </g>
+</svg>

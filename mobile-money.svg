@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="100%" height="100%">
+  <style>
+    .st0{fill:#FFCC00;}
+    .st1{fill:#000000;}
+    .st2{fill:#FFFFFF;}
+  </style>
+  <g>
+    <!-- Background -->
+    <rect class="st0" x="10" y="10" width="180" height="40" rx="5"/>
+    
+    <!-- MTN Mobile Money Text -->
+    <text x="60" y="35" font-family="Arial, sans-serif" font-weight="bold" font-size="16" class="st1">Mobile Money</text>
+    
+    <!-- MTN Logo -->
+    <circle class="st1" cx="30" cy="30" r="15"/>
+    <text x="22" y="36" font-family="Arial, sans-serif" font-weight="bold" font-size="14" class="st0">MTN</text>
+  </g>
+</svg>

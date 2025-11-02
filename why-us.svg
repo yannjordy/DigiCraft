@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" width="100%" height="100%">
+  <style>
+    .st0{fill:#4361EE;}
+    .st1{fill:#3A0CA3;}
+    .st2{fill:#4CC9F0;}
+    .st3{fill:#F8F9FA;}
+    .st4{fill:#2B2D42;}
+  </style>
+  <g>
+    <!-- Background Elements -->
+    <rect class="st3" x="50" y="50" width="400" height="200" rx="20" opacity="0.7"/>
+    
+    <!-- Quality Icon -->
+    <circle class="st0" cx="125" cy="100" r="30"/>
+    <path class="st3" d="M115,100 L125,110 L140,90" fill="none" stroke="#F8F9FA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <!-- Experience Icon -->
+    <circle class="st1" cx="250" cy="100" r="30"/>
+    <path class="st3" d="M235,100 L250,100 L250,85 M250,100 L265,100" fill="none" stroke="#F8F9FA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <!-- Support Icon -->
+    <circle class="st2" cx="375" cy="100" r="30"/>
+    <path class="st3" d="M365,95 C365,90 370,85 375,85 C380,85 385,90 385,95 L385,100 C385,105 380,110 375,110 L375,115 M375,125 L375,125" fill="none" stroke="#F8F9FA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <!-- Connecting Lines -->
+    <path class="st0" d="M155,100 L220,100" fill="none" stroke="#4361EE" stroke-width="2" stroke-dasharray="5,5"/>
+    <path class="st1" d="M280,100 L345,100" fill="none" stroke="#3A0CA3" stroke-width="2" stroke-dasharray="5,5"/>
+    
+    <!-- Text Placeholders -->
+    <rect class="st4" x="95" y="150" width="60" height="5" rx="2"/>
+    <rect class="st4" x="85" y="160" width="80" height="3" rx="1"/>
+    <rect class="st4" x="90" y="165" width="70" height="3" rx="1"/>
+    
+    <rect class="st4" x="220" y="150" width="60" height="5" rx="2"/>
+    <rect class="st4" x="210" y="160" width="80" height="3" rx="1"/>
+    <rect class="st4" x="215" y="165" width="70" height="3" rx="1"/>
+    
+    <rect class="st4" x="345" y="150" width="60" height="5" rx="2"/>
+    <rect class="st4" x="335" y="160" width="80" height="3" rx="1"/>
+    <rect class="st4" x="340" y="165" width="70" height="3" rx="1"/>
+  </g>
+</svg>
